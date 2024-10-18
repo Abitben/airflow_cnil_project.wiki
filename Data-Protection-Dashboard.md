@@ -1,10 +1,9 @@
-# Data Protection Dashboard
-
-## Intro
+## Introduction
 
 While I was a Data Privacy expert, I was lacking of an general overview of the French and European supervisory authorities on Data Protection activities. A few friends, who are still jurists in this scope of activity, asked me to develop a impactful tool that is easy to use to monitor. This dashboard, which is supplied with French supervisory authority (CNIL) Datasets and other scrapping techniques for European Authorities, could led teams to prioritize tasks that are subject either of many sanctions, either fines with a significant amount.
 
 The final dashboard is accessible at this address: [Data Privacy Dashboard](https://lookerstudio.google.com/reporting/4e789a26-5fff-4ce2-8b63-03b8bc5d371f/page/p_k856hmgqgd)
+
 
 ## Stack Overview
 
@@ -16,6 +15,7 @@ This project is running the following stack :
 * Transformation : dbt Core with BigQuery
 * Visualisation : Looker Studio 
  
+
 
 ![Overview](https://github.com/Abitben/airflow_cnil_project/blob/master/documentation/images/Drawing%202024-09-06%2016.20.52.excalidraw%201.png)
 
