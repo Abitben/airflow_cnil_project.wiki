@@ -17,7 +17,7 @@ This project is running the following stack :
  
 
 
-![Overview](https://github.com/Abitben/airflow_cnil_project/blob/master/documentation/images/Drawing%202024-09-06%2016.20.52.excalidraw%201.png)
+![Overview](https://github.com/Abitben/airflow_cnil_project/blob/master/documentation/images/Data%20protection%20-%20Overview.png)
 
 ## How to run this project
 
